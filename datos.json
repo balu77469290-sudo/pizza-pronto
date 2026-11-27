@@ -1,0 +1,1057 @@
+{
+  "months": [
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril",
+    "Mayo",
+    "Junio",
+    "Julio",
+    "Agosto",
+    "Setiembre",
+    "Octubre",
+    "Noviembre",
+    "Diciembre"
+  ],
+  "demand": [
+    [
+      244,
+      230,
+      223,
+      244,
+      230,
+      223,
+      244,
+      230,
+      223,
+      244,
+      230,
+      223
+    ],
+    [
+      217,
+      215,
+      216,
+      217,
+      215,
+      216,
+      217,
+      215,
+      216,
+      217,
+      215,
+      216
+    ]
+  ],
+  "days": [
+    26,
+    24,
+    26,
+    26,
+    26,
+    25,
+    27,
+    26,
+    26,
+    27,
+    25,
+    27
+  ],
+  "costs": {
+    "material": 15,
+    "stock": 0.5,
+    "external": 40,
+    "hire": 300,
+    "fire": 20,
+    "time": 0.1,
+    "regular": 4,
+    "overtime": 5,
+    "shift": 10,
+    "initial": 0,
+    "reserve": 0.1
+  },
+  "history": [
+    [
+      [
+        "ENERO",
+        240
+      ],
+      [
+        "FEBRERO",
+        235
+      ],
+      [
+        "MARZO",
+        245
+      ],
+      [
+        "ABRIL",
+        240
+      ],
+      [
+        "MAYO",
+        230
+      ],
+      [
+        "JUNIO",
+        229
+      ],
+      [
+        "JULIO",
+        248.57142857142858
+      ],
+      [
+        "AGOSTO",
+        250
+      ],
+      [
+        "SEPTIEMBRE",
+        260
+      ],
+      [
+        "OCTUBRE",
+        270
+      ],
+      [
+        "NOVIEMBRE",
+        265
+      ],
+      [
+        "DICIEMBRE",
+        220
+      ],
+      [
+        "ENERO",
+        221
+      ],
+      [
+        "FEBRERO",
+        225
+      ],
+      [
+        "MARZO",
+        244
+      ]
+    ],
+    [
+      [
+        "ENERO",
+        230
+      ],
+      [
+        "FEBRERO",
+        235
+      ],
+      [
+        "MARZO",
+        236
+      ],
+      [
+        "ABRIL",
+        220
+      ],
+      [
+        "MAYO",
+        219
+      ],
+      [
+        "JUNIO",
+        215
+      ],
+      [
+        "JULIO",
+        248
+      ],
+      [
+        "AGOSTO",
+        245
+      ],
+      [
+        "SEPTIEMBRE",
+        240
+      ],
+      [
+        "OCTUBRE",
+        230
+      ],
+      [
+        "NOVIEMBRE",
+        220
+      ],
+      [
+        "DICIEMBRE",
+        210
+      ],
+      [
+        "ENERO",
+        215
+      ],
+      [
+        "FEBRERO",
+        218
+      ],
+      [
+        "MARZO",
+        225
+      ]
+    ]
+  ],
+  "weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "materials": [
+    [
+      "A001",
+      "Masa/base de pizza ",
+      "kg",
+      0,
+      0,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "A002",
+      "Salsa de tomate",
+      "kg",
+      27,
+      10,
+      0,
+      20,
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "A003",
+      "Queso mozzarella",
+      "kg",
+      25,
+      10,
+      1,
+      20,
+      "PROVEDOR EXTERNO"
+    ],
+    [
+      "A004",
+      "Jamón",
+      "kg",
+      10,
+      5,
+      1,
+      25,
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "A005",
+      "Conserva de piña",
+      "Unidad",
+      12,
+      2,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "B001",
+      "Aceite Vegetal",
+      "Litros",
+      6,
+      2,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "B002",
+      "Sal ",
+      "Unidad",
+      6,
+      1,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "B003",
+      "Pepperoni",
+      "kg",
+      10,
+      5,
+      1,
+      25,
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "B004",
+      "Oregano",
+      "kg",
+      5,
+      3,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ],
+    [
+      "B005",
+      "Harina",
+      "kg",
+      10,
+      5,
+      0,
+      "LXL",
+      "PROVEDOR LOCAL"
+    ]
+  ],
+  "routes": [
+    [
+      "Pizza ",
+      30,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      30,
+      0,
+      null,
+      null,
+      165,
+      0
+    ],
+    [
+      "Masa",
+      null,
+      null,
+      40,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      35,
+      0,
+      null,
+      null
+    ],
+    [
+      "Tomate",
+      null,
+      null,
+      null,
+      null,
+      30,
+      0,
+      null,
+      null,
+      null,
+      null,
+      35,
+      0,
+      null,
+      null
+    ],
+    [
+      "Queso",
+      null,
+      null,
+      null,
+      null,
+      30,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Jamon",
+      null,
+      null,
+      null,
+      null,
+      30,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Peperoni",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Acite vegetal",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Sal",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Oregano",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "Conserva",
+      null,
+      null,
+      null,
+      null,
+      30,
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "capacity": [
+    36,
+    0,
+    36,
+    0,
+    36,
+    0,
+    36,
+    0,
+    36,
+    36,
+    36,
+    0,
+    36,
+    36
+  ],
+  "stations": [
+    "WC-01. Mezclar maza",
+    "WC-02.Amazar maza",
+    "WC-03. Corte de insumos",
+    "WC-04. Fermentacion de maza",
+    "WC-05.Moldeado de pizza",
+    "WC-06. Decoracion de pizza",
+    "WC-07. Horneado de pizza"
+  ],
+  "orders": [
+    [
+      "N° de orden",
+      "Proveedor",
+      "Tipo",
+      "Producto o servicio",
+      "Monto (S/)",
+      "Área usuaria",
+      "Estado"
+    ],
+    [
+      "OC-001",
+      "Molinos del Norte S.A.C.",
+      "Compra",
+      "Harina para masa de pizza (25 kg)",
+      185,
+      "Producción",
+      "Ejecutado"
+    ],
+    [
+      "OC-002",
+      "Lácteos San Marcos",
+      "Compra",
+      "Queso mozzarella (20 kg)",
+      760,
+      "Producción",
+      "Ejecutado"
+    ],
+    [
+      "OC-003",
+      "Agro Andina Cajamarca",
+      "Compra",
+      "Tomate fresco y salsa (lote semanal)",
+      245,
+      "Producción",
+      "Aprobado"
+    ],
+    [
+      "OC-004",
+      "Embutidos del Valle",
+      "Compra",
+      "Jamón y pepperoni (lote semanal)",
+      510,
+      "Producción",
+      "Aprobado"
+    ],
+    [
+      "OC-005",
+      "Frutícola La Encañada",
+      "Compra",
+      "Conserva de piña (12 unidades)",
+      144,
+      "Almacén",
+      "Ejecutado"
+    ],
+    [
+      "OC-006",
+      "Distribuidora El Sabor",
+      "Compra",
+      "Aceite, sal y orégano",
+      132.5,
+      "Producción",
+      "En proceso"
+    ],
+    [
+      "OC-007",
+      "Envases Cajamarca",
+      "Compra",
+      "Cajas para pizza (200 unidades)",
+      280,
+      "Almacén",
+      "Aprobado"
+    ],
+    [
+      "OC-008",
+      "Servicios Frío Norte",
+      "Servicio",
+      "Mantenimiento preventivo de refrigeradora",
+      350,
+      "Producción",
+      "Ejecutado"
+    ],
+    [
+      "OC-009",
+      "Logística Rápida Baños",
+      "Servicio",
+      "Reparto local de pedidos (semana)",
+      420,
+      "Ventas",
+      "En proceso"
+    ],
+    [
+      "OC-010",
+      "Servicios Frío Norte",
+      "Servicio",
+      "Revisión de cámara de conservación",
+      290,
+      "Almacén",
+      "Rechazado"
+    ]
+  ],
+  "providers": [
+    [
+      "Codigo proveedor",
+      "Nombre comercial",
+      "Producto",
+      "Calificacion"
+    ],
+    [
+      "PR-001",
+      "Molinos del Norte S.A.C.",
+      "Harina y masa/base de pizza",
+      "4.8/5"
+    ],
+    [
+      "PR-002",
+      "Agro Andina Cajamarca",
+      "Tomate fresco y salsa",
+      "4.6/5"
+    ],
+    [
+      "PR-003",
+      "Lácteos San Marcos",
+      "Queso mozzarella",
+      "4.9/5"
+    ],
+    [
+      "PR-004",
+      "Embutidos del Valle",
+      "Jamón y pepperoni",
+      "4.7/5"
+    ],
+    [
+      "PR-005",
+      "Frutícola La Encañada",
+      "Conserva de piña",
+      "4.5/5"
+    ],
+    [
+      "PR-006",
+      "Distribuidora El Sabor",
+      "Aceite vegetal, sal y orégano",
+      "4.4/5"
+    ],
+    [
+      "PR-007",
+      "Envases Cajamarca",
+      "Cajas y empaques para pizza",
+      "4.6/5"
+    ],
+    [
+      "PR-008",
+      "Servicios Frío Norte",
+      "Mantenimiento de refrigeración",
+      "4.3/5"
+    ]
+  ],
+  "sales": [
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      14,
+      "Local /Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-01",
+      "Pizza Americana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-01",
+      "Pizza Hawaiana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      15,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      15,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      15,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Local / Asesor 2"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Llamada / Asesor 3"
+    ],
+    [
+      "2026-02",
+      "Pizza Americana",
+      14,
+      "Delivery / Asesor 4"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "WhatsApp / Asesor 1"
+    ],
+    [
+      "2026-02",
+      "Pizza Hawaiana",
+      14,
+      "Local / Asesor 2"
+    ]
+  ],
+  "recipes": [
+    {
+      "A001": 0.3,
+      "A002": 0.1,
+      "A003": 0.1,
+      "A004": 0.05,
+      "A005": 0.05,
+      "B004": 0.1
+    },
+    {
+      "A001": 0.25,
+      "A002": 0.1,
+      "A003": 0.1,
+      "A004": 0.05,
+      "B003": 0.05,
+      "B004": 0.1
+    }
+  ],
+  "subrecipe": {
+    "B001": 0.01,
+    "B002": 0.01,
+    "B005": 0.01
+  }
+}
